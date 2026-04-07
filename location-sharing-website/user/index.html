@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Panel</title>
+<link rel="stylesheet" href="style.css">
+<script src="../shared/data.js"></script>
+</head>
+<body>
+<div class="container">
+  <h1>User Panel</h1>
+
+  <div id="login-form">
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="text" id="mobile" placeholder="Enter your mobile number">
+    <button onclick="requestAccess()">Request Access</button>
+    <p id="status"></p>
+  </div>
+
+  <div id="share-section" style="display:none;">
+    <h3>Welcome, <span id="userName"></span></h3>
+    <button onclick="startSharingLocation()">Share Location (5 min)</button>
+    <p id="timer">Time remaining: 5:00</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
